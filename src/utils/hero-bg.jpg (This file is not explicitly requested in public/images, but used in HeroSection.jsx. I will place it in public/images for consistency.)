@@ -1,0 +1,9 @@
+// public/images/hero-bg.jpg
+// This would be a real image file. For a text-only output, I'll describe it.
+// Description: A subtle, abstract background image with blurred light effects or a textured gradient.
+// For a real project, you'd place a suitable image here.
+// Example: A dark, blurred image of a cityscape at night, or abstract light streaks.
+// Since I cannot generate binary image data, this is a placeholder.
+// You can use a placeholder image URL or a local image.
+// For Vercel deployment, ensure this image exists in public/images.
+// For now, the HeroSection uses a gradient as primary background and this as an optional overlay.
